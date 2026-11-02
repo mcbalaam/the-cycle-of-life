@@ -1,0 +1,17 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: pico-rss
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: rss.mcblm.xyz
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: pico-rss
+                port:
+                  number: 80
