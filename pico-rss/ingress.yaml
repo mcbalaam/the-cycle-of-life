@@ -2,6 +2,8 @@ apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: pico-rss
+  annotations:
+    traefik.ingress.kubernetes.io/router.middlewares: pico-rss-cors@kubernetescrd
 spec:
   ingressClassName: traefik
   rules:

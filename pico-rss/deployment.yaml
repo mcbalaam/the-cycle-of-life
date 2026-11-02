@@ -48,6 +48,7 @@ spec:
             - { name: RSS_TARGET_DIR,       value: /data/head }   # /data = volume, head = symlink git-sync
             - { name: RSS_ORIGIN_URL,       value: "https://rss.mcblm.xyz" }
             - { name: RSS_FEED_TITLE,       value: "Shitposting 26 Pro Max" }
+            - { name: RSS_AUTHOR_NAME,      value: "mcbalaam" }
             - { name: RSS_TIMEOUT,          value: "10" }
           readinessProbe:
             httpGet: { path: /healthz, port: http }
