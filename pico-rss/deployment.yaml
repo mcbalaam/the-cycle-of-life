@@ -19,6 +19,8 @@ spec:
       labels:
         app: pico-rss
     spec:
+      nodeSelector:
+        kubernetes.io/hostname: alpha
       securityContext:
         fsGroup: 65533            # группа git-sync: запись в emptyDir и чтение SSH-ключа
       initContainers:
