@@ -23,7 +23,10 @@ spec:
         kubernetes.io/hostname: alpha
       containers:
         - name: mis-fortune
-          image: docker.io/mcbalaam/mis-fortune:latest
+          image: cr.mcblm.xyz/pub/mis-fortune:0.9.4
+          env:
+            - name: MISFORTUNE_PROXY_URL
+              value: "https://7tv.mcblm.xyz"
           ports:
             - name: http
               containerPort: 3000

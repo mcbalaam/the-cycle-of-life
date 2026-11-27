@@ -1,5 +1,8 @@
 externalURL: https://cr.mcblm.xyz
 
+registry:
+  relativeurls: true
+
 expose:
   type: ingress
   ingress:
