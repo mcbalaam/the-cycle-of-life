@@ -1,0 +1,19 @@
+externalURL: https://cr.mcblm.xyz
+
+expose:
+  type: ingress
+  ingress:
+    className: traefik
+    hosts:
+      core: cr.mcblm.xyz
+    annotations:
+      ingress.kubernetes.io/ssl-redirect: "false"
+      nginx.ingress.kubernetes.io/ssl-redirect: "false"
+
+existingSecretAdminPassword: harbor-admin
+
+persistence:
+  enabled: true
+  persistentVolumeClaim:
+    registry:
+      size: 50Gi

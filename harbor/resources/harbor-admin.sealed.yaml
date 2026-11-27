@@ -1,0 +1,13 @@
+---
+apiVersion: bitnami.com/v1alpha1
+kind: SealedSecret
+metadata:
+  name: harbor-admin
+  namespace: lab
+spec:
+  encryptedData:
+    HARBOR_ADMIN_PASSWORD: AgAgUZUlu9Bc4Yx1QggJFkYJ25taDxnOBGSJy06yMKiP+UIk1rQfoeS+wpptlq9urL2JrCixV+tnotDaEkwSADs3Zqrez1G8iyWDvHAuDxhrvpgRqa0GJRp/rkhd+o+14hbOUMpLk8625X2A2R8IHuzwYBxm8ACJbc/7rSp9toErat6RrsvAHKDYJZvZeCYSCFM+LQwPdRr6c23d0fZcngRrW+gjZ/vPqq0fPgQtYBPgP+OPBVAUJgp4/YHFhqk0uJCpo+3hW1+DGepIasfIAMF3DrRg/9RvxKKd+tqRxl8GMD4+faazPa2F6d24Bs/x6P9+gVDzkZH8B3OONjgM2QCyyVx+69o6tYU6y9T1ZVjYPVMw12tZEPj+84lU+LHVhKqNQhoPmvWTMp6VKZjohcpDVprtWAah+CjSh1XHcEW6RMAojxY/IZ9aAl0heVx3uJ7aQHrLeDEkQrdCa1kPdgjBSoaIVoJFOLkEvb6O9vxEQXMN6+pr+ORu5vW7AdEUugmoidiw66T+UOYWxe4+8ZdlVjPuvPlTm5UvSJTbPFCt1bkoAbWnoXo8JEi9KIsacCUHO1MChmXgmlR7dmPcQgMf61BhmAoC620czhjqBmfbqQfmFk+6l606hRiW9wUgpPjxquqmWmoHaHDOVHEsQsN4F4EEIsqJ8z8Dp8c+ucVjMYqvJ2Yr2gH3NxbKDOmKh1M99IhyAVvfECd0cM9fj7Q=
+  template:
+    metadata:
+      name: harbor-admin
+      namespace: lab
