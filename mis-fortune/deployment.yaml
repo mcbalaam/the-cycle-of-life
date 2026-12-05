@@ -23,7 +23,7 @@ spec:
         kubernetes.io/hostname: alpha
       containers:
         - name: mis-fortune
-          image: cr.mcblm.xyz/pub/mis-fortune:0.9.4
+          image: cr.mcblm.xyz/pub/mis-fortune:0.9.6
           env:
             - name: MISFORTUNE_PROXY_URL
               value: "https://7tv.mcblm.xyz"

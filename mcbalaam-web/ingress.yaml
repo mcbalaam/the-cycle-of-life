@@ -1,0 +1,17 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: mcbalaam-web
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: mcblm.xyz
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: mcbalaam-web
+                port:
+                  number: 80

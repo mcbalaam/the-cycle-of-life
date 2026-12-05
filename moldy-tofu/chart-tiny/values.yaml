@@ -1,0 +1,19 @@
+replicas: 1
+
+image: ""
+port: 80
+env: {}
+
+strategy: {}
+nodeSelector: {}
+securityContext: {}
+
+resources: {}
+readinessProbe: {}
+livenessProbe: {}
+
+initContainers: []
+extraContainers: []
+
+volumeMounts: []
+volumes: []
