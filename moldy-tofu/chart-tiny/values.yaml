@@ -17,3 +17,13 @@ extraContainers: []
 
 volumeMounts: []
 volumes: []
+
+service:
+  port: 80
+  type: ClusterIP
+  protocol: TCP
+
+ingress:
+  enabled: false
+
+extraObjects: []

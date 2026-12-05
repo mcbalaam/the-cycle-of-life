@@ -18,7 +18,7 @@ spec:
             pathType: Prefix
             backend:
               service:
-                name: {{ $.Values.service.name | default (printf "%s-service" $.Release.Name) | quote }}
+                name: {{ include "helm-tiny.serviceName" $ | quote }}
                 port:
                   number: {{ $.Values.service.port }}
 {{- end }}
