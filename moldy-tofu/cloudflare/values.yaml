@@ -1,0 +1,14 @@
+zone-id: 7d1a9371ca975e875322932f8f37c193
+master-ip: 177.1.186.139
+
+records:
+  7tv.mcblm.xyz: { proxied: false }
+  cr.mcblm.xyz: { proxied: true }
+  immich.mcblm.xyz: { proxied: true }
+  mcblm.xyz: { proxied: true }
+  mis.mcblm.xyz: { proxied: false }
+  net.mcblm.xyz: { proxied: false }
+  ntfy.mcblm.xyz: { proxied: true }
+  omp.mcblm.xyz: { proxied: true }
+  rss.mcblm.xyz: { proxied: true }
+  vault.mcblm.xyz: { proxied: true }
