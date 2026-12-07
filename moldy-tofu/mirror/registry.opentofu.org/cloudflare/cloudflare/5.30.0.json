@@ -1,0 +1,11 @@
+{
+  "archives": {
+    "linux_amd64": {
+      "hashes": [
+        "h1:NxMn7OFjTtzHfywm9ApG7ihXGUWTvHyYUlE7TfSDHbs=",
+        "zh:e6396e475cb58c23f1069328251c73435cc61af3d592201024eb66bc54831e88"
+      ],
+      "url": "terraform-provider-cloudflare_5.30.0_linux_amd64.zip"
+    }
+  }
+}
