@@ -4,6 +4,4 @@ metadata:
   name: traefik
   namespace: kube-system
 spec:
-  valuesContent: |-
-    nodeSelector:
-      kubernetes.io/hostname: alpha
+  externalTrafficPolicy: Cluster

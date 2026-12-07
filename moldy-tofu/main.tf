@@ -16,6 +16,10 @@ module "apps" {
   pico_rss_resource_values = module.resources.pico_rss_values
 }
 
+module "cloudflare" {
+  source = "./cloudflare"
+}
+
 moved {
   from = helm_release.mis-fortune
   to   = module.apps.helm_release.mis-fortune
