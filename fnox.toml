@@ -1,0 +1,6 @@
+[providers.vault]
+type = "bitwarden"
+backend = "rbw"
+
+[profiles.prod.secrets]
+CLOUDFLARE_API_TOKEN = { provider = "vault", value = "Cloudflare API Token" }
