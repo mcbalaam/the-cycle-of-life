@@ -1,6 +1,7 @@
 replicas: 1
 
 image: ""
+imagePullSecrets: []
 port: 80
 env: {}
 
