@@ -35,11 +35,13 @@ resource "harbor_project" "projects" {
     priv = false
   }
 
-  name   = each.key
-  public = each.value
+  name                   = each.key
+  public                 = each.value
+  vulnerability_scanning = true
 
   lifecycle {
     prevent_destroy = true
+    ignore_changes  = [storage_quota]
   }
 }
 
