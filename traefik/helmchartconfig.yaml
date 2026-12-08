@@ -4,4 +4,7 @@ metadata:
   name: traefik
   namespace: kube-system
 spec:
-  externalTrafficPolicy: Cluster
+  valuesContent: |-
+    service:
+      spec:
+        externalTrafficPolicy: Cluster
