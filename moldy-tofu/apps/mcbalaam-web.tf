@@ -6,7 +6,7 @@ resource "helm_release" "mcbalaam-web" {
   take_ownership   = true
 
   values = [yamlencode({
-    image = "cr.mcblm.xyz/priv/mcbalaam-web:latest"
+    image = "cr.mcblm.xyz/priv/mcbalaam-web:1.3.0"
     port  = 3001
 
     imagePullSecrets = [{ name = "mcbalaam-web-harbor-pull" }]
