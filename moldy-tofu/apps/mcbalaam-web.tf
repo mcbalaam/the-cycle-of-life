@@ -9,7 +9,7 @@ resource "helm_release" "mcbalaam-web" {
     image = "cr.mcblm.xyz/priv/mcbalaam-web:latest"
     port  = 3001
 
-    imagePullSecrets = [{ name = "harbor-pull" }]
+    imagePullSecrets = [{ name = "mcbalaam-web-harbor-pull" }]
 
     env = {
       GATUS_URL = "http://100.74.228.162:8088/"
