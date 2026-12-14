@@ -12,3 +12,4 @@ records:
   omp.mcblm.xyz: { proxied: true }
   rss.mcblm.xyz: { proxied: true }
   vault.mcblm.xyz: { proxied: true }
+  brewmvp.mcblm.xyz: { proxied: true }

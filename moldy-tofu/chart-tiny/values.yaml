@@ -4,6 +4,7 @@ image: ""
 imagePullSecrets: []
 port: 80
 env: {}
+envFrom: []
 
 strategy: {}
 nodeSelector: {}
