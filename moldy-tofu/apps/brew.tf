@@ -6,7 +6,7 @@ resource "helm_release" "brew" {
 
   values = [yamlencode({
     replicas = 1
-    image    = "cr.mcblm.xyz/priv/brew:1.0.0"
+    image    = "cr.mcblm.xyz/priv/brew:1.1.0"
     port     = 8080
 
     imagePullSecrets = [{ name = "mcbalaam-web-harbor-pull" }]
